@@ -5,47 +5,29 @@ import HorizontalCard from "../components/HorizontalCard.astro";
 
 <BaseLayout title = "Projects" sideBarActiveItemID="projects">
   <div>
-    <div class="text-3xl w-full font-bold mb-5">Projects Header</div>
+    <div class="text-3xl w-full font-bold mb-5">Projects Portfolio</div>
   </div>
 
-  <HorizontalCard
-    title="Demo Project 1"
-    img="/post_img.webp"
-    desc="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-    url="#"
-    badge="NEW"
-  />
   <div class="divider my-0"></div>
   <HorizontalCard
-    title="Demo Project 2"
-    img="/post_img.webp"
-    desc="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-    url="#"
+    title="RAG Directed AI Chatbot"
+    img="/RAG.webp"
+    desc="RAG (Retrieval-Augmented-Generation) Chatbot, integrating a language model and handling user interactions powered by Streamlit."
+    url="https://github.com/Samkwt/rag-chatbot-main/tree/main"
   />
 
-  <div>
-    <div class="text-3xl w-full font-bold mb-5 mt-10">Projects Header</div>
-  </div>
-
+  <div class="divider my-0"></div>
   <HorizontalCard
-    title="Demo Project 3"
-    img="/post_img.webp"
-    desc="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-    url="#"
-    badge="FOSS"
+    title="Comprehensive Quote Management System"
+    img="/QMS.webp"
+    desc="Developed separate interfaces for associates (quote creation, editing, and finalization) and CompanyHQ (quotemanagement with flags, line items, notes, and discounts). Implemented a ConvertToOrder system for automated quote processing/commission calculations and an Admin Panel for profile management and advanced quote filtering."
+    url="https://github.com/NathanR0903/467group"
   />
   <div class="divider my-0"></div>
   <HorizontalCard
-    title="Demo Project 4"
-    img="/post_img.webp"
-    desc="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-    url="#"
-  />
-  <div class="divider my-0"></div>
-  <HorizontalCard
-    title="Demo Project 5"
-    img="/post_img.webp"
-    desc="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-    url="#"
+    title="Karaoke DJ System"
+    img="/karaokedj.webp"
+    desc="Developed a web-based karaoke management system using PHP, HTML, CSS, and MySQL, featuring user friendly interfaces for singers to search and sign up for songs with advanced search options, and separate queues for standard and priority song requests."
+    url="https://github.com/z1945368/CSCI466Karaoke"
   />
 </BaseLayout>

@@ -4,16 +4,7 @@ import TimeLineElement from "../components/cv/TimeLine.astro";
 ---
 
 <BaseLayout title="Resume" sideBarActiveItemID="cv">
-  <div class="mb-5">
-    <div class="text-3xl w-full font-bold">Profile</div>
-  </div>
 
-  <div class="mb-10 text-justify">
-    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna
-    aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis
-    aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
-    cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-  </div>
 
   <div class="mb-5">
     <div class="text-3xl w-full font-bold">Education</div>
@@ -21,72 +12,91 @@ import TimeLineElement from "../components/cv/TimeLine.astro";
 
   <div class="time-line-container grid gap-4 mb-10">
     <TimeLineElement
-      title="Title Name"
-      subtitle="[start year] to [end year] at [Study Center Name], [City], [Country]"
-    />
+      title="Northern Illinois University"
+      subtitle="August 2023 to May 2025 at Dekalb, IL"
+    >
+    <div class="details mt-2">
+      <p><strong>Degree:</strong> Bachelor of Science in Computer Science with Emphasis in Software Development</p>
+      <p><strong>GPA:</strong> 3.48 / 4.0</p>
+      <p><strong>Relevant Coursework:</strong>  Data Structures and Algorithm Analysis, UNIX and Network Programming, Computer
+ Programming in Assembler Language, Database Programming, Intro to Software Engineering , Computer
+ Architecture and Systems programming, Enterprise Application COBOL programming, Principles of Compilers,
+ iOS mobile device programming, Principles of Operating Systems</p>
+    </div>
+    </TimeLineElement>
+
     <TimeLineElement
-      title="Title Name"
-      subtitle="[start year] to [end year] at [Study Center Name], [City], [Country]"
-    />
+      title="Harper College"
+      subtitle="August 2021 to May 2023 at Palatine, IL"
+    >
+    <div class="details mt-2">
+      <p><strong>Degree:</strong> Associates in Engineering Science</p>
+      <p><strong>GPA:</strong> 3.50 / 4.0</p>
+      <p><strong>Relevant Coursework:</strong>  Calculus 1-3, Discrete Mathematics, Computer Science I-II</p>
+    </div>
+    </TimeLineElement>
+    
   </div>
 
   <div class="mb-5">
-    <div class="text-3xl w-full font-bold">Experience</div>
+    <div class="text-3xl w-full font-bold">Work Experience</div>
   </div>
 
   <div class="time-line-container mb-10">
     <TimeLineElement
-      title="Job Title at Project or Company Name"
-      subtitle="From [Start Date] to [End Date] at [Company], [City], [Country]"
+      title="Student Aide"
+      subtitle="From June 2022 to May 2023 at Business and Social Sciences Division Office at Harper College, Palatine, IL"
     >
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident.
+       • Provided substantial front-line support and customer service, effectively assisting students and staff with inquiries,
+ appointment scheduling, and administrative tasks <br>
+ • Played a part in maintaining a professional and courteous atmosphere, handling incoming calls, and coordinating
+ appointments, while gaining valuable experience in administrative roles. <br>
+ • Assisted in maintaining accurate records, including data entry and file management, to support the office’s
+ administrative tasks.
     </TimeLineElement>
     <TimeLineElement
-      title="Job Title at Project or Company Name"
-      subtitle="From [Start Date] to [End Date] at [Company], [City], [Country]"
+      title="Circulation Student Aide"
+      subtitle="From June 2022 to May 2023 at Harper College Library, Palatine, IL"
     >
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident.
-    </TimeLineElement>
-    <TimeLineElement
-      title="Job Title at Project or Company Name"
-      subtitle="From [Start Date] to [End Date] at [Company], [City], [Country]"
-    >
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident.
+      • Executed tasks as a Library Student Aide by assisting patrons in locating resources, answering inquiries, and
+ promoting a positive and welcoming library experience. <br>
+ • Contributed to the efficient operation of the library by shelving and organizing books, magazines, and other
+ materials, ensuring a well-maintained and orderly environment for students and faculty. <br>
+ • Collaborated with library staff to support various projects, including inventory management, event preparation,
+ and library outreach activities, gaining valuable experience in library operations.
     </TimeLineElement>
   </div>
-
-  <div class="mb-5">
-    <div class="text-3xl w-full font-bold">Certifications</div>
-  </div>
-
-  <ul class="list-disc mx-6 mb-10 grid gap-2">
-    <li>
-      <a href="#" target="_blank"> Certification Name (with link)</a>
-    </li>
-    <li>
-      <a href="#" target="_blank"> Certification Name (with link)</a>
-    </li>
-  </ul>
 
   <div class="mb-5">
     <div class="text-3xl w-full font-bold">Skills</div>
   </div>
 
-  <ul class="list-disc md:columns-5 columns-2 mx-6">
-    <li>Skill Name</li>
-    <li>Skill Name</li>
-    <li>Skill Name</li>
-    <li>Skill Name</li>
-    <li>Skill Name</li>
-    <li>Skill Name</li>
-    <li>Skill Name</li>
-    <li>Skill Name</li>
-    <li>Skill Name</li>
-    <li>Skill Name</li>
-    <li>Skill Name</li>
-    <li>Skill Name</li>
-    <li>Skill Name</li>
-    <li>Skill Name</li>
-    <li>Skill Name</li>
+  <ul class="list-disc md:columns-5 columns-2 mx-6 mb-16">
+    <li>C#</li>
+    <li>C++</li>
+    <li>Python</li>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>Assembly(IBM System/370)</li>
+    <li>JavaScript</li>
+    <li>SQL</li>
+    <li>Bootstrap</li>
+    <li>Java</li>
+    <li>PHP</li>
+    <li>Swift</li>
+    <li>React</li>
   </ul>
+
+    <div class="mb-5">
+  <div class="text-3xl w-full font-bold">Developer Tools</div>
+</div>
+
+<ul class="list-disc md:columns-5 columns-2 mx-6">
+  <li>Git/GitHub</li>
+  <li>Visual Studio</li>
+  <li>VS Code</li>
+  <li>Figma</li>
+  <li>Xcode</li>
+  <li>Repl.it</li>
+</ul>
 </BaseLayout>
